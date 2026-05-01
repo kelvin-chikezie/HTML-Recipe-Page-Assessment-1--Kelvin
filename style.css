@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;     
+}
+
+.Recipe-Name-Description {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 12px;
+    background-color: rgb(227, 227, 252);
+    color: rgb(7, 0, 34);
+    padding: 20px;  
+    margin: 20px 50px;
+    border-radius: 20px;
+}
+
+.name,
+.desc {
+    margin: 0;
+}
+
+
+.Recipe-Image{
+    display: flex;
+    justify-content: center; 
+    align-items: center;       
+}
+.Recipe-Image img {
+    width: 60%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.Recipe-Details-Section{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+.Recipe-Details {
+    width: 57%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 18px;
+    background-color: rgb(246, 246, 254);
+    color: rgb(7, 0, 34);
+    padding: 20px;  
+    margin: 20px 0px;
+    border-radius: 20px;
+    justify-content: center;
+    
+}
+.Recipe-Details h3 {
+    margin: 0;
+}
+.Recipe-Details ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align: start;
+    gap: 18px;
+    display: flex;
+}
+
+.Recipe-Ingredients-Section{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+.Recipe-Ingredients {
+    width: 57%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 18px;
+    background-color: rgb(246, 246, 254);
+    color: rgb(7, 0, 34);
+    padding: 20px;  
+    margin: 5px 0px;
+    border-radius: 20px;
+}
+
+.Recipe-Ingredients ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    gap: 18px;
+    display: flex;
+    flex-direction: column; 
+
+}
+
+.Recipe-Ingredients h3 {
+    margin: 0;
+}
+
+.Recipe-Instructions-Section{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}   
+
+.Recipe-Instructions {
+    width: 57%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 18px;
+    background-color: rgb(246, 246, 254);
+    color: rgb(7, 0, 34);
+    padding: 20px;  
+    margin: 5px 0px;
+    border-radius: 20px;
+} 
+.Recipe-Instructions h3 {
+    margin: 0;
+}
+.Recipe-Instructions ol {
+    text-align: left;
+    gap: 18px;
+    display: flex;
+    flex-direction: column; 
+}     
+
+.Recipe-Tips-Section{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}   
+.Recipe-Tips {
+    width: 57%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 18px;
+    background-color: rgb(246, 246, 254);
+    color: rgb(7, 0, 34);
+    padding: 20px;  
+    margin: 5px 20px;
+    border-radius: 20px;
+}   
+.Recipe-Tips h3 {
+    margin: 0;
+}       
+.Recipe-Source-Section{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}   
+.Recipe-Source {
+    width: 57%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 18px;
+    background-color: rgb(246, 246, 254);
+    color: rgb(7, 0, 34);
+    padding: 20px;  
+    margin: 5px 20px;
+    border-radius: 20px;
+}   
+.Recipe-Source h3 {
+    margin: 0;
+}   
+
+.Recipe-Source a:hover {
+    text-decoration: underline;
+}
+
